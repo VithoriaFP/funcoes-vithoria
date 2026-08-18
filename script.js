@@ -1,15 +1,72 @@
-const caixaPrincipal = document.querySelector(".caixa-principal");
-const caixaPergunta = document.querySelector(".caixa-perguntas");
-const caixaAlternativas = document.querySelector(".caixa-alternativas");
-const caixaResultado = document.querySelector(".caixa-resultado");
-const textoResultado = document.querySelector(".texto-resultado");
+const caixaprincipal = document.queryselector(".caixa-principal");
+const caixaperguntas = document.queryselector(".caixa-perguntas"); 
+const caixaalternativas = document.queryselector(".caixa-alternativas");
+const caixaresultado = document.queryselector(".caixa-resultado");
+const textoresultado = document.queryselector(".texto-resultado");
 
-const pergunta1 = [
-    enunciado: "Pergunta 1", 
+const perguntas = [
+    {
+    enunciado: "Qual é a principal função da química no tratamento da água?",
     alternativas: [
-        "Alternativa 1", 
-        "Alternativa 2"
-    ]
+        {
+          texto: "Remover impurezas e microrganismos.", 
+          afirmacao: "afirmacao" 
+        },
+    {
+        texto:"Aumentar a quantidade de sujeira na água."
+        afirmacao: "afirmacao"
+    }
+         
+        
+    ] 
+},
+{
+    enunciado: "Qual produto pode ser usado para desinfetar a água?",
+    alternativas: [
+        "Cloro.", 
+        "Óleo."
+    ] 
+},
+{
+    enunciado: "A coagulação no tratamento da água serve para:",
+    alternativas: [
+        "Juntar partículas pequenas para facilitar sua remoção.", 
+        "Adicionar mais partículas à água."
+    ] 
+},
+{
+    enunciado: "Por que a água precisa ser filtrada?",
+    alternativas: [
+        "Para retirar partículas e impurezas.", 
+        "Para deixá-la mais salgada."
+    ] 
+},
+{
+    enunciado: "O tratamento da água é importante porque:",
+    alternativas: [
+        "Ajuda a tornar a água adequada para o consumo.", 
+        "Aumenta a quantidade de microrganismos presentes na água."
+    ] 
+}
+];
 
-    "Pergunta 2"
-]
+let atual = 0;
+let perguntaAtual;
+
+function mostrapergunta() {
+    perguntaAtual = perguntas[atual];
+    caixaPerguntas.textcontent = perguntaAtual.enunciado;
+    mostraralternativas();
+}
+
+function mostraralternativas(){
+    for(const alternativa of perguntaAtual.alternativas){
+       const botaoAlternativa = document.crateElement("button");
+       botaoAlternativa.textcontent = alternativa.texto;
+       botaoAlternativa.addEventListener("click", function)
+       caixaAlternativa.appendChild(botaoAlternativa);
+
+    }
+}
+
+mostraPergunta();
