@@ -63,7 +63,11 @@ function mostraralternativas(){
     for(const alternativa of perguntaAtual.alternativas){
        const botaoAlternativa = document.crateElement("button");
        botaoAlternativa.textcontent = alternativa.texto;
-       botaoAlternativa.addEventListener("click", function)
+       botaoAlternativa.addEventListener("click", function(){
+      atual++;
+      mostraPergunta();
+
+    })
        caixaAlternativa.appendChild(botaoAlternativa);
 
     }
